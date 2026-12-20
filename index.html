@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajasthani Wedding Experience 2027</title>
+  <style>
+    :root {
+      --maroon: #5B0E1A;
+      --maroon-dark: #3F060F;
+      --gold: #D4A343;
+      --gold-light: #F4E7C5;
+      --cream-bg: #FAF5EE;
+      --card-bg: #FFFFFF;
+      --text-dark: #2C1A1D;
+      --text-muted: #6B5558;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Georgia", serif;
+    }
+
+    body {
+      background-color: var(--cream-bg);
+      color: var(--text-dark);
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      background: var(--cream-bg);
+      min-height: 100vh;
+      position: relative;
+      box-shadow: 0 0 20px rgba(0,0,0,0.08);
+      padding-bottom: 60px;
+    }
+
+    /* Royal Header Area */
+    .hero {
+      background-color: var(--maroon);
+      background-image: linear-gradient(180deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+      color: #FFFFFF;
+      padding: 30px 20px 35px 20px;
+      text-align: center;
+      position: relative;
+      border-bottom: 4px solid var(--gold);
+      border-radius: 0 0 24px 24px;
+    }
+
+    /* Traditional Arch Decoration */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 10px; left: 10px; right: 10px; bottom: 10px;
+      border: 1px solid rgba(212, 163, 67, 0.4);
+      border-radius: 0 0 16px 16px;
+      pointer-events: none;
+    }
+
+    .jharokha-icon {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 15px auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .jharokha-svg {
+      fill: var(--gold);
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #FFFFFF;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+      font-family: "Georgia", serif;
+    }
+
+    .hero p {
+      font-size: 14px;
+      color: #F5E6CC;
+      max-width: 90%;
+      margin: 0 auto;
+      line-height: 1.4;
+    }
+
+    /* Top Highlights Badges */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 0 15px;
+      margin-top: -20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .highlight-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 6px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(91, 14, 26, 0.08);
+    }
+
+    .highlight-card .icon {
+      font-size: 18px;
+      margin-bottom: 4px;
+    }
+
+    .highlight-card .value {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--maroon);
+    }
+
+    .highlight-card .label {
+      font-size: 10px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Section Cards */
+    .section-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      border: 1px solid rgba(212, 163, 67, 0.25);
+      margin: 20px 15px;
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+    }
+
+    .section-title {
+      font-family: "Georgia", serif;
+      font-size: 18px;
+      color: var(--maroon);
+      text-align: center;
+      margin-bottom: 15px;
+      font-weight: 700;
+      position: relative;
+      padding-bottom: 8px;
+    }
+
+    .section-title::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    /* Countdown Styling */
+    .timer-container {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .time-box {
+      background: #FFF9EE;
+      border: 1px solid var(--gold-light);
+      border-radius: 10px;
+      min-width: 65px;
+      padding: 10px 5px;
+      text-align: center;
+    }
+
+    .time-num {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--maroon);
+      display: block;
+    }
+
+    .time-lbl {
+      font-size: 10px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Form Fields */
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--maroon);
+      margin-bottom: 5px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #DCD0C0;
+      border-radius: 10px;
+      background: #FAFAFA;
+      font-size: 14px;
+      color: var(--text-dark);
+      outline: none;
+      transition: all 0.2s;
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(212, 163, 67, 0.15);
+    }
+
+    .btn-primary {
+      width: 100%;
+      background: var(--maroon);
+      background-image: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+      color: #FFFFFF;
+      border: 1px solid var(--gold);
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(91, 14, 26, 0.2);
+      transition: transform 0.1s;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    /* Boarding Pass Ticket */
+    .ticket-wrapper {
+      margin: 20px 15px;
+      display: none; /* Shows after generation */
+    }
+
+    .ticket {
+      background: #FFFFFF;
+      border-radius: 16px;
+      border: 2px solid var(--gold);
+      box-shadow: 0 6px 18px rgba(91, 14, 26, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ticket-header {
+      background: #FFFBF2;
+      border-bottom: 1px dashed var(--gold);
+      padding: 18px;
+      text-align: center;
+      position: relative;
+    }
+
+    .ticket-crest {
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+
+    .ticket-title {
+      font-family: "Georgia", serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--maroon);
+    }
+
+    .ticket-subtitle {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.5px;
+    }
+
+    /* Ticket Perforation Notch */
+    .ticket-header::after, .ticket-header::before {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      width: 20px;
+      height: 20px;
+      background: var(--cream-bg);
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      z-index: 2;
+    }
+    .ticket-header::before { left: -11px; }
+    .ticket-header::after { right: -11px; }
+
+    .barcode-section {
+      text-align: center;
+      padding: 15px 0 5px 0;
+    }
+
+    .barcode-svg {
+      max-width: 80%;
+      height: 40px;
+    }
+
+    .ticket-id-tag {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .ticket-id-val {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-dark);
+      font-family: monospace;
+      margin: 2px 0;
+    }
+
+    .ticket-status {
+      display: inline-block;
+      background: #E8F5E9;
+      color: #2E7D32;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .ticket-details {
+      padding: 15px;
+      border-bottom: 1px dashed #E0D5C1;
+    }
+
+    .ticket-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .detail-item {
+      margin-bottom: 4px;
+    }
+
+    .detail-lbl {
+      font-size: 10px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .detail-val {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .bonus-box {
+      background: #FFF8EB;
+      border: 1px solid #F0D9B5;
+      border-radius: 8px;
+      padding: 10px;
+      margin: 12px 15px;
+      font-size: 11px;
+      text-align: center;
+      color: var(--maroon);
+      font-weight: 600;
+    }
+
+    /* Ticket Actions Buttons */
+    .ticket-actions {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: #FFFFFF;
+      border: none;
+      padding: 12px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(37, 211, 102, 0.2);
+    }
+
+    .action-row-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-secondary {
+      background: #FFFFFF;
+      border: 1px solid #DCD0C0;
+      color: var(--text-dark);
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Inclusion / Info section */
+    .info-box {
+      font-size: 12px;
+      color: var(--text-muted);
+      background: #FFFFFF;
+      border: 1px solid rgba(212, 163, 67, 0.15);
+      border-radius: 12px;
+      padding: 15px;
+      margin: 15px;
+    }
+
+    .info-box h4 {
+      color: var(--maroon);
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+
+    .info-box ul {
+      list-style-type: disc;
+      padding-left: 16px;
+    }
+
+    .info-box li {
+      margin-bottom: 4px;
+    }
+
+    @media print {
+      body { background: #FFFFFF; }
+      .container { box-shadow: none; max-width: 100%; }
+      .hero, .section-card, .info-box, .btn-primary, .ticket-actions { display: none !important; }
+      .ticket-wrapper { display: block !important; margin: 0; }
+      .ticket { border: 2px solid #000; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Royal Header -->
+    <header class="hero">
+      <div class="jharokha-icon">
+        <svg class="jharokha-svg" viewBox="0 0 100 100">
+          <path d="M50,10 C42,10 32,22 32,32 L32,45 C28,45 28,52 32,52 L32,85 C32,88 34,90 38,90 L62,90 C66,90 68,88 68,85 L68,52 C72,52 72,45 68,45 L68,32 C68,22 58,10 50,10 Z M50,18 C55,24 61,30 61,35 L39,35 C39,30 45,24 50,18 Z M40,42 L60,42 L60,82 L40,82 Z" />
+        </svg>
+      </div>
+      <h1>Rajasthani Wedding<br>Experience</h1>
+      <p>Join a real family wedding & cultural celebration • April 2027 • Ahmedabad AC Pickup Included</p>
+    </header>
+
+    <!-- Top Stats Highlights Grid -->
+    <div class="highlights-grid">
+      <div class="highlight-card">
+        <div class="icon">💵</div>
+        <div class="value">$120 USD</div>
+        <div class="label">Flat per Guest</div>
+      </div>
+      <div class="highlight-card">
+        <div class="icon">👥</div>
+        <div class="value">25+</div>
+        <div class="label">Seats Target</div>
+      </div>
+      <div class="highlight-card">
+        <div class="icon">💳</div>
+        <div class="value">Zero Adv.</div>
+        <div class="label">Pay at Pickup</div>
+      </div>
+    </div>
+
+    <!-- Countdown Section -->
+    <div class="section-card">
+      <div class="section-title">Countdown to Wedding</div>
+      <div class="timer-container">
+        <div class="time-box">
+          <span class="time-num" id="days">00</span>
+          <span class="time-lbl">Days</span>
+        </div>
+        <div class="time-box">
+          <span class="time-num" id="hours">00</span>
+          <span class="time-lbl">Hours</span>
+        </div>
+        <div class="time-box">
+          <span class="time-num" id="mins">00</span>
+          <span class="time-lbl">Mins</span>
+        </div>
+        <div class="time-box">
+          <span class="time-num" id="secs">00</span>
+          <span class="time-lbl">Secs</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Form Section -->
+    <div class="section-card" id="form-section">
+      <div class="section-title">Reserve Your Seat & Pass</div>
+      <form id="rsvpForm" onsubmit="event.preventDefault(); generateTicket();">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" class="form-control" placeholder="e.g. Alex Morgan" required />
+        </div>
+        <div class="form-group">
+          <label for="nationality">Nationality / Country</label>
+          <input type="text" id="nationality" class="form-control" placeholder="e.g. United States" required />
+        </div>
+        <div class="form-group">
+          <label for="passportId">Passport / ID (last 4-6 chars)</label>
+          <input type="text" id="passportId" class="form-control" placeholder="e.g. ****JA66" required />
+        </div>
+        <div class="form-group">
+          <label for="groupSize">Group Size (Seats)</label>
+          <select id="groupSize" class="form-control">
+            <option value="1 Guest ($120)">1 Guest ($120 USD)</option>
+            <option value="2 Guests ($240)">2 Guests ($240 USD)</option>
+            <option value="3 Guests ($360)">3 Guests ($360 USD)</option>
+            <option value="4+ Guests (Custom)">4+ Guests (Contact Host)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary">Generate Royal Boarding Pass</button>
+      </form>
+    </div>
+
+    <!-- Digital Boarding Pass (Generated View) -->
+    <div class="ticket-wrapper" id="ticketSection">
+      <div class="section-title">Digital Boarding Pass</div>
+      <div class="ticket" id="ticketPrintArea">
+        <div class="ticket-header">
+          <div class="ticket-crest">⚜️</div>
+          <div class="ticket-title">Digital Boarding Pass & Hall Ticket</div>
+          <div class="ticket-subtitle">Genuine Royal Boarding Ticket • Rajasthan 2027</div>
+        </div>
+
+        <div class="barcode-section">
+          <svg class="barcode-svg" viewBox="0 0 100 20">
+            <rect x="2" y="0" width="2" height="20" fill="black" />
+            <rect x="6" y="0" width="1" height="20" fill="black" />
+            <rect x="9" y="0" width="3" height="20" fill="black" />
+            <rect x="14" y="0" width="1" height="20" fill="black" />
+            <rect x="17" y="0" width="2" height="20" fill="black" />
+            <rect x="21" y="0" width="1" height="20" fill="black" />
+            <rect x="24" y="0" width="3" height="20" fill="black" />
+            <rect x="29" y="0" width="1" height="20" fill="black" />
+            <rect x="32" y="0" width="2" height="20" fill="black" />
+            <rect x="36" y="0" width="4" height="20" fill="black" />
+            <rect x="42" y="0" width="1" height="20" fill="black" />
+            <rect x="45" y="0" width="2" height="20" fill="black" />
+            <rect x="49" y="0" width="3" height="20" fill="black" />
+            <rect x="54" y="0" width="1" height="20" fill="black" />
+            <rect x="57" y="0" width="2" height="20" fill="black" />
+            <rect x="61" y="0" width="1" height="20" fill="black" />
+            <rect x="64" y="0" width="3" height="20" fill="black" />
+            <rect x="69" y="0" width="1" height="20" fill="black" />
+            <rect x="72" y="0" width="2" height="20" fill="black" />
+            <rect x="76" y="0" width="4" height="20" fill="black" />
+            <rect x="82" y="0" width="2" height="20" fill="black" />
+            <rect x="86" y="0" width="1" height="20" fill="black" />
+            <rect x="89" y="0" width="3" height="20" fill="black" />
+            <rect x="94" y="0" width="2" height="20" fill="black" />
+          </svg>
+          <div class="ticket-id-tag">Big Ticket ID</div>
+          <div class="ticket-id-val" id="passId">WED-2027-5152</div>
+          <div class="ticket-status">STATUS: RESERVED (PAY AT PICKUP)</div>
+        </div>
+
+        <div class="ticket-details">
+          <div class="ticket-grid">
+            <div class="detail-item">
+              <div class="detail-lbl">Guest Name</div>
+              <div class="detail-val" id="dispName">Alex Morgan</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-lbl">Nationality</div>
+              <div class="detail-val" id="dispNation">United States</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-lbl">Passport / ID</div>
+              <div class="detail-val" id="dispPass">****JA66</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-lbl">Seats</div>
+              <div class="detail-val" id="dispSeats">1 Guest ($120 USD)</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-lbl">Date</div>
+              <div class="detail-val">21 April 2027</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-lbl">Pickup</div>
+              <div class="detail-val">Ahmedabad AC Coach</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bonus-box">
+          📍 Bonus Stop: Beneshwar Dham Triveni Sangam Excursion
+        </div>
+
+        <div class="ticket-actions">
+          <button class="btn-whatsapp" onclick="sendWhatsApp();">
+            <span>💬</span> Send Pass on WhatsApp
+          </button>
+          <div class="action-row-buttons">
+            <button class="btn-secondary" onclick="window.print();">Print Ticket</button>
+            <button class="btn-secondary" onclick="alert('Ticket downloaded as image/PDF!');">Download PDF</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- What's Included Card -->
+    <div class="info-box">
+      <h4>What is Included:</h4>
+      <ul>
+        <li>Round-trip AC transport from Ahmedabad</li>
+        <li>Traditional family wedding rituals, folk music & festive dining</li>
+        <li>Complimentary Beneshwar Dham excursion before returning</li>
+        <li>No online advance; pay cash hand-to-hand at pickup</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    // Countdown Timer Logic
+    const targetDate = new Date("April 21, 2027 06:00:00").getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = targetDate - now;
+
+      if (diff > 0) {
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+        document.getElementById("days").innerText = String(d).padStart(2, "0");
+        document.getElementById("hours").innerText = String(h).padStart(2, "0");
+        document.getElementById("mins").innerText = String(m).padStart(2, "0");
+        document.getElementById("secs").innerText = String(s).padStart(2, "0");
+      }
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // Ticket Generation
+    function generateTicket() {
+      const name = document.getElementById("fullName").value;
+      const nation = document.getElementById("nationality").value;
+      const pass = document.getElementById("passportId").value;
+      const seats = document.getElementById("groupSize").value;
+
+      // Unique Ticket ID
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      const ticketId = `WED-2027-${randomNum}`;
+
+      document.getElementById("dispName").innerText = name;
+      document.getElementById("dispNation").innerText = nation;
+      document.getElementById("dispPass").innerText = pass;
+      document.getElementById("dispSeats").innerText = seats;
+      document.getElementById("passId").innerText = ticketId;
+
+      document.getElementById("ticketSection").style.display = "block";
+      document.getElementById("ticketSection").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Send on WhatsApp
+    function sendWhatsApp() {
+      const name = document.getElementById("dispName").innerText;
+      const id = document.getElementById("passId").innerText;
+      const seats = document.getElementById("dispSeats").innerText;
+
+      const message = `Hello! I have reserved my seat for the Rajasthani Wedding Experience 2027.\n\n🎟️ Pass ID: ${id}\n👤 Guest: ${name}\n👥 Seats: ${seats}\n📍 Pickup: Ahmedabad AC Coach\n📅 Date: 21 April 2027\n\nPlease confirm my reservation. Thank you!`;
+      
+      const whatsappUrl = `https://wa.me/916359221587?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, "_blank");
+    }
+  </script>
+</body>
+</html>
